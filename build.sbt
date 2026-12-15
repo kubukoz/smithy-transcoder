@@ -75,7 +75,7 @@ val smithyDump = project
     libraryDependencies ++= Seq(
       "software.amazon.smithy" % "smithy-model" % "1.75.1",
       "software.amazon.smithy" % "smithy-syntax" % "1.75.1",
-      "com.disneystreaming.alloy" % "alloy-core" % "0.3.41",
+      "com.disneystreaming.alloy" % "alloy-core" % "0.3.42",
     ),
     autoScalaLibrary := false,
     javacOptions ++= Seq(
